@@ -165,13 +165,7 @@ Traffic-Analytics/
 
 ---
 
-## 📷 Dashboard Preview
-
-(Add screenshots of your Power BI dashboard here.)
-
----
-
-## 🚀 Future Enhancements
+# 🚀 Future Enhancements
 
 - Real-time traffic monitoring
 - Traffic congestion prediction
