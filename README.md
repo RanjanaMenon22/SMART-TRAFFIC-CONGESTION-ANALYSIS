@@ -185,6 +185,6 @@ Traffic-Analytics/
 
 **Ranjana Menon**
 
-M.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)
+M.Tech – ARTIFICIAL INTELLIGENCE AND DATA SCIENCE IN COLLARATION WITH LTI MINDTREE
 
 VIT Chennai
